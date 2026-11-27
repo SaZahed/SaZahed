@@ -1,16 +1,13 @@
 # Hi there👋
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Welcome%20to%20my%20GitHub&fontSize=35&fontColor=ffffff&animation=fadeIn" width="100%" />
-</p>
+<img width="1009" height="243" alt="grafik" src="https://github.com/user-attachments/assets/c75ec384-641e-4f5e-8a55-a3244533bffa" />
+
 
 <p align="center">
   <b>Computer Science Student @ Hochschule Bremen</b>
 </p>
 
 ---
-
-<img src="SaZahed-profile-banner.svg" width=100%>
 
 ### 👨‍💻 About Me
 
