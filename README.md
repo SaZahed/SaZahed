@@ -9,9 +9,8 @@
 </p>
 
 ---
-<details>
-    <summary>SVG Format</summary>
-    <img src="SaZahed-profile-banner.svg" width=60%>
+
+<img src="SaZahed-profile-banner.svg" width=100%>
 
 ### 👨‍💻 About Me
 
