@@ -46,7 +46,7 @@ I enjoy learning new technologies, building practical projects and continuously 
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
 </p>
 
-Data Science & Artificial Intelligence
+Fundamentals in Data Science & Artificial Intelligence 
 
 <p>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
@@ -66,7 +66,7 @@ Databases & Big Data
 </p>
 
 
-**Linux, Cloud & DevOps**
+**Linux & currently learning Cloud & DevOps**
 
 <p>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
