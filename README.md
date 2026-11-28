@@ -21,7 +21,7 @@ I enjoy learning new technologies, building practical projects and continuously 
 - Web Development
 - Cloud Computing & IT Infrastructure
 - Artificial Intelligence
-- DevOps & Automation
+- DevOps
 
 ### 🛠️ Tech Stack & Tools
 
@@ -88,9 +88,6 @@ Development Tools & Frameworks
 
 ### 🚀 Currently
 
-- Improving my programming skills through hands-on projects
 - Exploring software development and modern technologies
-- Expanding my knowledge of Cloud, Linux and DevOps
+- Participation in a DevOps course
 - Looking for an internship to gain practical experience
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sazahed&" alt="sazahed" /></p>
